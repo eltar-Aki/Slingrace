@@ -173,7 +173,7 @@ function step(r,h){
  if(r.hold&&!r.rope&&!z&&!r.fin&&!r.gr){const a=pick(r);if(a)r.rope={x:a.x,y:a.y,L:Math.hypot(a.x-r.x,a.y-r.y)}}
  if(!r.hold)r.rope=null;
  r.inv-=h;r.tb-=h;r.st-=h;r.pc-=h;
- const vm=950*r.sk*(r.tb>0?1.35:1)*r.rb,G=(z?9000:1500)*r.g;
+ const vm=Infinity,G=(z?9000:1500)*r.g;
  const taut=r.rope&&Math.hypot(r.x-r.rope.x,r.y-r.rope.y)>=r.rope.L-1;
  if(!r.fin&&!taut){if(r.gas){if(r.vx<vm)r.vx+=(r.gr?(r.vx<250?220:90):55)*(r.tb>0?3:1)*h;else r.vx-=250*h}else if(r.gr)r.vx=Math.max(0,r.vx-1100*h)}
  const bp=BO.some(b=>r.x>b.x&&r.x<b.x+b.w&&r.y>b.y-130&&r.y<b.y);if(bp){r.vx=Math.min(r.vx+1600*h,vm*1.4);if(!r.ib&&r.gr){r.vy=-620;r.gr=false;r.jl=1}}r.ib=bp;
