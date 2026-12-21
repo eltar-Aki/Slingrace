@@ -1,0 +1,10 @@
+{
+  "name": "swing-race-multiplayer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "מרוץ הנדנוד - משחק מרוצים דו-ממדי עם חדרים לחברים",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "socket.io": "^4.8.1" },
+  "engines": { "node": ">=18" }
+}
