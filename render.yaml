@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: swing-race-friends
+    name: marotz-hanidnud
     runtime: node
     plan: free
     buildCommand: npm install
